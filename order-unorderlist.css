@@ -1,0 +1,14 @@
+h1{
+    color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: xx-large; 
+font-weight: 500;
+}
+ol,ul{
+    color: rgb(0, 195, 255);
+}
+body{
+    background-image: url(./img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}

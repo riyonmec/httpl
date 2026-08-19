@@ -1,0 +1,21 @@
+.main{
+    display: flex;
+}
+.left iframe{
+    height: 100%;
+}
+.bottom{
+    display: flex;
+}
+.bottom_left{
+    width: 250px;
+    height: 500px;
+}
+.bottom_right{
+    height: 250px;
+    width: 500px;
+}
+.top iframe{
+    height: 400px;
+    width: 800px;
+}
